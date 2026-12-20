@@ -81,7 +81,7 @@ Confusion Matrix
 �
 ⚙ Installation
 Clone the repository
-git clone https://github.com/ ❤️‍🔥/CodeAlpha_IrisFlowerClassification.git
+git clone https://github.com/https://github.com/adhithyanpalanisamy8514-create/CodeAlpha_Iris_Flower_Classification.git/CodeAlpha_IrisFlowerClassification.git
 Install the required libraries
 pip install -r requirements.txt
 Run the notebook
@@ -95,4 +95,4 @@ Build a web application for flower prediction
 👨‍💻 Author
 **Adhithyan **
 CodeAlpha Data Science Internship
-GitHub:
+GitHub:https://github.com/adhithyanpalanisamy8514-create/CodeAlpha_Iris_Flower_Classification.git
